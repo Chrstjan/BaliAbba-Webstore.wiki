@@ -48,9 +48,18 @@ Dependencies: user click.
 remove dom elements
 
 ## buildProductCard
-Dependencies: data, dom element id to build in.
+Dependencies: product data, category data, dom element id to build in.
 * data is as expected
 * data is converted
 *  Create DOM elements for the product container, header text, image, reviews container, price/button container, button, footer container, description
  * text, and stock amount text.
  * Populate each element with relevant content or attributes as needed.
+
+## buildCategoryCard
+Dependencies: category data, dom element id to build in.
+* Data is as expected
+* Data is converted
+* Create dom element as category card container
+* Create dom element for category image
+* Create dom element for category header text
+* Populate each element with relevant content or attributes as needed.
