@@ -5,6 +5,13 @@ Dependencies:  domelement id to build in, loading graphics url.
 Create dom element for graphics
 create dom element for text.
 
+## removeLoadingAnimation
+Dependencies: data
+* is data as expected
+* remove dom elements
+* else
+* errorSystem
+
 ## getCategoryData
 Dependencies: API url.
 send request to api url
