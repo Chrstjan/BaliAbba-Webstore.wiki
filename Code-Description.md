@@ -40,26 +40,27 @@ Dependencies: Product data
 
 ## buildSidebar
 Dependencies: data, dom element id to build in.
-Create dom element for container
-Create dom element for text
+* Create DOM element to serve as the container for the sidebar.
+* Create DOM element to represent the text within the sidebar.
+* Populate the sidebar with category data by dynamically generating a list (`<ul>`) with list items (`<li>`) representing each category.
+
 
 ## removeSidebar
 Dependencies: user click.
-remove dom elements
+* Detect the user click event on the designated "x" button within the sidebar.
+* Remove dom element serving as the sidebar container from the dom
 
 ## buildProductCard
 Dependencies: product data, category data, dom element id to build in.
-* data is as expected
-* data is converted
-*  Create DOM elements for the product container, header text, image, reviews container, price/button container, button, footer container, description
- * text, and stock amount text.
- * Populate each element with relevant content or attributes as needed.
+* Ensure the provided data is as expected and convert it if necessary.
+* Create DOM elements for the product container, header text, image, reviews container, price/button container, button, footer container, description
+* text, and stock amount text.
+* Populate each element with the relevant content or attributes derived from the provided data.
+ 
 
 ## buildCategoryCard
 Dependencies: category data, dom element id to build in.
-* Data is as expected
-* Data is converted
-* Create dom element as category card container
-* Create dom element for category image
-* Create dom element for category header text
-* Populate each element with relevant content or attributes as needed.
+* Ensure the provided data is as expected and convert it if necessary.
+* Create a DOM element to serve as the container for the category card.
+* Create DOM elements for the category image and header text.
+* Populate each element with the relevant content or attributes derived from the provided data.
