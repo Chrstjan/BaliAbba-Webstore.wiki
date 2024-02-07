@@ -7,10 +7,10 @@ create dom element for text.
 
 ## removeLoadingAnimation
 Dependencies: data
-* is data as expected
-* remove dom elements
-* else
-* errorSystem
+is data as expected
+remove dom elements
+else
+errorSystem
 
 ## getCategoryData
 Dependencies: API url.
