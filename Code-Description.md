@@ -49,15 +49,5 @@ remove dom elements
 
 ## buildProductCard
 Dependencies: data, dom element id to build in.
-* Create dom element for product container
-* Create dom element for product header text
-* Create dom element for product image
-* Create dom element for product reviews container
-* Create dom element for product reviews text
-* Create dom element for product price / button container
-* Create dom element for product price text
-* Create dom element for product button
-* Create dom element for product button text
-* Create dom element for product footer container
-* Create dom element for product description text
-* Create dom element for product stock amount text
+* Create DOM elements for the product container, header text, image, reviews container, price/button container, button, footer container, description text, and stock amount text.
+* Populate each element with relevant content or attributes as needed.
