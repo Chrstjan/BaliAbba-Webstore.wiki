@@ -37,3 +37,12 @@ Dependencies: Product data
 * send data to BuildNavBar
 * else
 * end data to errorSystem
+
+## buildSidebar
+Dependencies: data, dom element id to build in.
+Create dom element for container
+Create dom element for text
+
+## removeSidebar
+Dependencies: click.
+remove dom elements
