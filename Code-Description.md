@@ -1,6 +1,32 @@
 # Landing Page
 
-## createLoadingScreen
-`Dependencies:  domelement id to build in, loading graphics url.`
-`Create dom element for graphics`
-`create dom element for text.`
+## createLoadingAnimation
+Dependencies:  domelement id to build in, loading graphics url.
+Create dom element for graphics
+create dom element for text.
+
+## getCategoryData
+Dependencies: API url.
+send request to api url
+when recieved data, convert data to readable format
+send data to reciveCategoryData
+
+## reciveCategoryData
+Dependencies: Category data
+* is data as expected
+* send data to BuildNavBar
+* else
+* end data to errorSystem
+
+## getProductData
+Dependcies: API url.
+send request to api url
+when recieved data, convert data to readable format
+send data to reciveProductData
+
+## reciveProductData
+Dependencies: Product data
+* is data as expected
+* send data to BuildNavBar
+* else
+* end data to errorSystem
