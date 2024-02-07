@@ -21,7 +21,7 @@ send data to reciveCategoryData
 ## reciveCategoryData
 Dependencies: Category data
 * is data as expected
-* send data to BuildNavBar
+* send data to BuildSidebar
 * else
 * end data to errorSystem
 
@@ -34,7 +34,7 @@ send data to reciveProductData
 ## reciveProductData
 Dependencies: Product data
 * is data as expected
-* send data to BuildNavBar
+* send data to BuildSidebar
 * else
 * end data to errorSystem
 
