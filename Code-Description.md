@@ -44,12 +44,13 @@ Create dom element for container
 Create dom element for text
 
 ## removeSidebar
-Dependencies: click.
+Dependencies: user click.
 remove dom elements
 
 ## buildProductCard
 Dependencies: data, dom element id to build in.
 * data is as expected
 * data is converted
-* Create DOM elements for the product container, header text, image, reviews container, price/button container, button, footer container, description text, and stock amount text.
-* Populate each element with relevant content or attributes as needed.
+*  Create DOM elements for the product container, header text, image, reviews container, price/button container, button, footer container, description
+ * text, and stock amount text.
+ * Populate each element with relevant content or attributes as needed.
