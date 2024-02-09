@@ -53,6 +53,14 @@ Dependencies: data requests
 * display error message in the dom to user
 * retry fetching the data
 
+## displayErrorMessage
+Dependencies: data fetching error
+
+* If the dataError function recives a error in data function
+* Console log the error in details to the developer
+* Dipslay a error message to the user in the dom
+* run the data fetching functions again
+
 ## buildSidebar
 Dependencies: data, dom element id to build in.
 * Create DOM element to serve as the container for the sidebar.
