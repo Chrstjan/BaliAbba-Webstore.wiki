@@ -45,6 +45,14 @@ Dependencies: All Data
 * else
 * send data to errorSystem
 
+## dataError
+Dependencies: data requests
+* if data fetching throws an error
+* diagnose error
+* display error in console to developer
+* display error message in the dom to user
+* retry fetching the data
+
 ## buildSidebar
 Dependencies: data, dom element id to build in.
 * Create DOM element to serve as the container for the sidebar.
