@@ -38,6 +38,13 @@ Dependencies: Product data
 * else
 * end data to errorSystem
 
+## recivedAllData
+Dependencies: All Data
+* checks all required data is recived
+* checks if all data is converted to the correct format
+* else
+* send data to errorSystem
+
 ## buildSidebar
 Dependencies: data, dom element id to build in.
 * Create DOM element to serve as the container for the sidebar.
